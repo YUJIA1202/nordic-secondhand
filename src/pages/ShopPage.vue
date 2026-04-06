@@ -3,7 +3,7 @@
     <!-- Hero -->
     <div class="hero">
       <h1>Scandinavian <em>craft</em><br>delivered to your door</h1>
-      <p>Curated goods from Copenhagen, Stockholm &amp; Oslo； Helsinki</p>
+      <p>Curated goods from Copenhagen, Stockholm, Oslo, Helsinki</p>
       <div class="hero-btns">
         <button class="btn-hero primary" @click="scrollToGrid">Shop Now</button>
         <RouterLink to="/chat" class="btn-hero outline">Talk to Us</RouterLink>
